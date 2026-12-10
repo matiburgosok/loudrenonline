@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-10T11:24:23-03:00",
- "servidor": false,
- "online": 0,
+ "actualizado": "2026-12-10T11:39:23-03:00",
+ "servidor": true,
+ "online": 1,
  "version": "1.2.0",
  "descarga": {
   "url": "https://github.com/matiburgosok/loudrenonline/releases/latest/download/Instalador-Loudren-Online.exe",
