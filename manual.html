@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Manual del juego · Loudren Online</title>
+<meta name="description" content="Manual de Loudren Online: la historia, cómo entrenar, misiones, jefes, gemas, monturas, viajes, retos, clanes y comandos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<!-- Generado por herramientas/manual_web.py a partir del manual del juego: no editar a mano -->
+<style>
+:root{
+  color-scheme: dark;
+  --fondo:#0f0b09; --fondo-2:#16110e; --panel:#1e1713;
+  --blanco:#f6efe4; --texto:#e9dfd1; --gris:#bcac97; --cian:#e2b04a;
+  --linea:rgba(233,223,209,.14); --linea-fuerte:rgba(233,223,209,.32);
+  --serif:"Cormorant Garamond", Garamond, Georgia, serif;
+  --sans:"Manrope", "Segoe UI", system-ui, sans-serif;
+}
+*,*::before,*::after{ box-sizing:border-box; }
+html{ scroll-behavior:smooth; scroll-padding-top:90px; }
+@media (prefers-reduced-motion: reduce){ html{ scroll-behavior:auto; } }
+body{ margin:0; background:var(--fondo); color:var(--texto); font-family:var(--sans); font-size:1.05rem; line-height:1.7; }
+a{ color:var(--cian); }
+:focus-visible{ outline:2px solid var(--cian); outline-offset:3px; border-radius:3px; }
+.barra{ position:sticky; top:0; z-index:5; background:rgba(15,11,9,.94); backdrop-filter:blur(10px); border-bottom:1px solid var(--linea); }
+.barra div{ width:min(1180px, 100% - 2.5rem); margin-inline:auto; height:68px; display:flex; align-items:center; justify-content:space-between; gap:1rem; }
+.marca{ font-family:var(--serif); font-weight:600; font-size:1.4rem; letter-spacing:.22em; color:var(--blanco); text-decoration:none; }
+.volver{ color:var(--texto); text-decoration:none; font-weight:700; font-size:.92rem; letter-spacing:.06em; border:1px solid var(--linea-fuerte); padding:.4rem .9rem; }
+.volver:hover{ color:var(--blanco); border-color:var(--cian); }
+.cabecera{ text-align:center; padding:4rem 1.25rem 2.5rem; }
+.antetitulo{ margin:0 0 .4rem; color:var(--cian); font-weight:800; font-size:.85rem; letter-spacing:.24em; text-transform:uppercase; }
+h1{ margin:0; font-family:var(--serif); font-weight:600; color:var(--blanco); font-size:clamp(2.6rem, 6vw, 4rem); letter-spacing:.06em; line-height:1.1; }
+.cabecera p.nota{ color:var(--gris); margin:.8rem auto 0; max-width:40rem; }
+.cuerpo{ width:min(1180px, 100% - 2.5rem); margin:0 auto 5rem; display:grid; grid-template-columns:250px 1fr; gap:3rem; align-items:start; }
+.indice{ position:sticky; top:90px; background:var(--panel); border:1px solid var(--linea); border-radius:4px; padding:1.2rem 1.3rem; }
+.indice h2{ margin:0 0 .6rem; font-size:.8rem; letter-spacing:.2em; text-transform:uppercase; color:var(--blanco); }
+.indice ol{ margin:0; padding-left:1.3rem; font-size:.95rem; }
+.indice li{ margin:.2rem 0; }
+.indice a{ color:var(--texto); text-decoration:none; }
+.indice a:hover{ color:var(--cian); }
+.capitulo{ border-bottom:1px solid var(--linea); padding-bottom:2.2rem; margin-bottom:2.2rem; max-width:46rem; }
+.capitulo h3{ margin:0 0 1rem; font-family:var(--serif); font-weight:600; color:var(--blanco); font-size:2rem; line-height:1.2; }
+.capitulo h4{ margin:1.6rem 0 .5rem; font-family:var(--serif); font-weight:700; color:var(--cian); font-size:1.35rem; }
+.capitulo p{ margin:0 0 .8rem; }
+.capitulo p.item{ padding-left:1.1rem; border-left:2px solid var(--linea-fuerte); }
+.capitulo p.fila{ margin:0 0 .35rem; color:var(--texto); }
+.capitulo strong{ color:var(--blanco); }
+.capitulo img{ display:block; max-width:100%; height:auto; margin:.6rem 0 1rem; border:1px solid var(--linea-fuerte); border-radius:3px; image-rendering:auto; }
+footer{ border-top:1px solid var(--linea); padding:2rem 1.25rem; text-align:center; color:var(--gris); font-size:.92rem; }
+@media (max-width: 860px){
+  .cuerpo{ grid-template-columns:1fr; gap:1.5rem; }
+  .indice{ position:static; }
+}
+</style>
+</head>
+<body>
+<header class="barra">
+  <div>
+    <a class="marca" href="index.html">LOUDREN</a>
+    <a class="volver" href="index.html#guia">← Volver a la web</a>
+  </div>
+</header>
+
+<main>
+  <div class="cabecera">
+    <p class="antetitulo">Guía del jugador</p>
+    <h1>Manual del juego</h1>
+    <p class="nota">Es el mismo manual que tenés dentro del juego (el objeto «Manual de Loudren»): la historia, cómo subir de nivel y todo lo que podés hacer en el reino.</p>
+  </div>
+
+  <div class="cuerpo">
+    <nav class="indice" aria-label="Índice del manual">
+      <h2>Índice</h2>
+      <ol>
+      <li><a href="#contexto">Contexto</a></li>
+      <li><a href="#historia-de-loudren">Historia de Loudren</a></li>
+      <li><a href="#entrenar">Entrenar</a></li>
+      <li><a href="#misiones-de-la-venganza">Misiones de la venganza</a></li>
+      <li><a href="#jefes-mvp">Jefes (MVP)</a></li>
+      <li><a href="#gemas-para-incrustar">Gemas para incrustar</a></li>
+      <li><a href="#trabajadores-y-artesanos">Trabajadores y artesanos</a></li>
+      <li><a href="#monturas">Monturas</a></li>
+      <li><a href="#mapa-del-mundo-y-lugares">Mapa del mundo y lugares</a></li>
+      <li><a href="#viajes-portales-y-barcos">Viajes: portales y barcos</a></li>
+      <li><a href="#retos">Retos</a></li>
+      <li><a href="#fundar-clan">Fundar clan</a></li>
+      <li><a href="#items-de-canjeo">Ítems de canjeo</a></li>
+      <li><a href="#subastas">Subastas</a></li>
+      <li><a href="#comandos-utiles">Comandos útiles</a></li>
+      </ol>
+    </nav>
+    <article>
+      <section class="capitulo" id="contexto">
+        <h3>Contexto</h3>
+        <h4>¿Por qué soy nivel máximo?</h4>
+        <p>Sos el guerrero más fuerte de estas tierras. Por eso el rey Lewis II te encomendó la misión de detener a Folen antes de que invoque al General del Abismo.</p>
+        <h4>¿Por qué estoy en una cueva?</h4>
+        <p>Estás en la Guarida de Folen, donde planea su ataque contra Loudren. Tenés que llegar al fondo antes de que sea demasiado tarde.</p>
+        <h4>¿Qué debo hacer?</h4>
+        <p>Recorré la cueva y enfrentá al General del Abismo en una batalla cuerpo a cuerpo. Demostrá tu gran poder.</p>
+        <h4>¿Cuál es el fin?</h4>
+        <p>El General es demasiado fuerte: vas a caer en batalla y Folen te va a quitar tus poderes. Despertarás en el bosque, en nivel 1. Ahí empieza tu venganza: volver a hacerte fuerte con las misiones del entrenador, derrotar al General del Abismo y, al final, enfrentar solo a Folen. ¿Comenzamos?</p>
+      </section>
+
+      <section class="capitulo" id="historia-de-loudren">
+        <h3>Historia de Loudren</h3>
+        <p>En tiempos antiguos, en otra era, se encontraban las tierras de Loudren. Ubicadas en el lado occidental del continente, eran lideradas por un pacífico, justo y joven rey llamado Lewis II, conocido como &quot;El Victorioso&quot;. A su lado estaban sus protectores y defensores de las tierras, Los Caballeros, y su consejero, el hechicero llamado Folen. Todos vivían en armonía… Sus ciudadanos se sentían seguros de su líder y de las tierras que disponían, pero nadie sabía del oscuro plan que se avecinaba.</p>
+        <p>Un día normal como cualquier otro, el rey realizaba sus correspondientes tareas para la mejoría y el orden de sus tierras, pidiendo llamar a su consejero, el hechicero. Nadie podía encontrar a Folen, y al rey le pareció demasiado extraña su desaparición sin dejar ningún tipo de pergamino de dónde se lo pudiese encontrar. El rey no perdió su tiempo en busca de su consejero, y ordenó a su escolta partir rumbo con sus gobernantes a informarles de las nuevas noticias a realizar en sus tierras y llevarlas a cabo.</p>
+        <p>Lo que nadie sabía es que Folen estaba ideando un plan tan siniestro y malvado que las tierras de Loudren sufrirían las consecuencias de tan despiadado plan.</p>
+        <p>Folen siempre quiso el poder absoluto del reino, y al ser el consejero del padre de Lewis II, siempre creyó que al estar al lado del rey Lewis conseguiría tener la sucesión del reino. Antes de fallecer, el rey Lewis decidió sin temblar la voz la sucesión del reino a su hijo, ordenándole que sea justo con sus ciudadanos y leal al reino. Esto a Folen lo decepcionó y sintió una traición de parte del rey Lewis, generando en el hechicero las ansias de venganza y de poder. Él recurrió a las antiguas y oscuras enseñanzas de magia negra, llevadas a cabo con sacrificios, conjuros poco comunes y objetos nunca antes vistos. Tal así, que le permitió conseguir el poder suficiente para conseguir su venganza y así tener el control total del reino a la fuerza. Tanto era su poder y su fuerza, que trajo del abismo a esqueletos vivientes, zombies, apariciones y un ser tan diabólico y malvado que lideraría sus tropas camino hacia su venganza: El General del Abismo.</p>
+        <p>Los rumores no tardaron en llegar al reino, sobre personas asesinadas por esqueletos vivientes y zombies. Dejando éstos en una ciudad de Dardania el mensaje de que el hechicero Folen atacaría sin piedad al reino, y por ende controlaría todas las tierras de Loudren.</p>
+        <p>El rey Lewis II, desesperado por tal noticia, recordó que en tiempos de batalla se encontraba un guerrero tan fuerte y capaz de contraatacar que no dudó en llamarlo y le ordenó que defienda a su rey, pero más que nada pidió defender las tierras de Loudren para que no cayeran en manos despiadadas como las de Folen.</p>
+        <p>Y aquí comienza tu historia. ¿Serás capaz de continuarla?</p>
+      </section>
+
+      <section class="capitulo" id="entrenar">
+        <h3>Entrenar</h3>
+        <p>En Loudren tenés dos maneras de entrenar:</p>
+        <p class="item"><strong>Las misiones</strong>: dan mucha experiencia, oro y objetos, y te van llevando por la historia. Hacé doble clic en el Instructor de Misiones:</p>
+        <img src="imagenes/manual/p04_1.png" alt="" width="120" height="132" loading="lazy">
+        <p class="fila">Dardania: 1, 40, 28</p>
+        <p class="fila">Helsinor: 52, 53, 41</p>
+        <img src="imagenes/manual/p04_2.png" alt="" width="120" height="132" loading="lazy">
+        <p>A su lado, el Instructor de puntos de canjeo (Dardania 1, 45, 28) da misiones que premian con puntos de canjeo.</p>
+        <p class="item"><strong>Por tu cuenta</strong>: explorando el mundo, cazando criaturas y buscando a los jefes (ver Jefes).</p>
+        <p><strong>Importante</strong>: sin las misiones no pasás del nivel 50. Para seguir subiendo hasta el 70 tenés que derrotar al General del Abismo (ver Misiones de la venganza).</p>
+        <p><strong>Hora Dorada</strong>: de lunes a viernes, de 19:30 a 20:00, las criaturas dan el doble de experiencia y 1,5 veces el oro.</p>
+      </section>
+
+      <section class="capitulo" id="misiones-de-la-venganza">
+        <h3>Misiones de la venganza</h3>
+        <p>El Instructor de Misiones te las da desde el nivel 13 (con /INFOQUEST ves las tuyas). La mayoría se pueden repetir; las de la historia se hacen una sola vez y en este orden:</p>
+        <p class="item"><strong>El comienzo del final</strong> (nivel 50): derrotá al General del Abismo, en el segundo piso del Abismo. Sin esta misión no pasás del nivel 50; al cumplirla podés llegar al 70.</p>
+        <p class="item"><strong>Las cenizas del General</strong> (52): 5 Aprendices del Hechicero y 2 Golems Infernales en la Dungeon Zhor.</p>
+        <p class="item"><strong>El aquelarre de Gildor</strong> (54): 10 Brujas y 5 Medusas en la Dungeon Gildor.</p>
+        <p class="item"><strong>El frío que no muere</strong> (57): 5 Yetis y 3 Golems de Hielo en la Dungeon Helada.</p>
+        <p>De la 2.ª a la 4.ª te dan una <strong>gema naranja</strong> cada una.</p>
+        <p class="item"><strong>Los seguidores de Folen</strong> (60): 15 bandidos, 15 paladines y 5 magos aprendices de Folen en el Abismo.</p>
+        <p class="item"><strong>Lo que duerme bajo la tundra</strong> (62): 4 Leviatanes y 2 Elementales de Fuego Anciano en las tundras de Gildor y Zhor.</p>
+        <p class="item"><strong>La flota de los ahogados</strong> (65): 5 Galeones Fantasmales y 3 Krakens (Castillo Tétrico y mar de Helsinor).</p>
+        <p class="item"><strong>El Templo Olvidado</strong> (67): 3 Guardianes y 3 Hechiceros de Ceniza en el Corazón del Templo (ver Mapa del mundo y lugares). Premio: 2 gemas naranjas y una <strong>violeta</strong>.</p>
+        <p class="item"><strong>La caída de Folen</strong> (70): enfrentá a Folen en su sala, en lo más profundo del Abismo. Pueden entrar todos, pero le pega uno solo por vez; si dejás de pegarle 30 segundos, caés o te vas, queda libre y se cura. Al perder vida invoca a sus siervos.</p>
+        <h4>El Victorioso</h4>
+        <p>Quien vence a Folen libera Loudren: todo el reino se entera y desde ese día su descripción lo muestra para siempre como El Victorioso.</p>
+      </section>
+
+      <section class="capitulo" id="jefes-mvp">
+        <h3>Jefes (MVP)</h3>
+        <p>Algunas criaturas son <strong>jefes</strong>: difíciles de vencer (no se pueden paralizar), dan mucha experiencia y cada una suelta un premio propio:</p>
+        <img src="imagenes/manual/p07_1.png" alt="" width="112" height="112" loading="lazy">
+        <p><strong>Unicornio</strong>: Tundra Luft (mapa 36). Jefe de nivel bajo.</p>
+        <p>Premio: Bastón Nudoso o Anillo del Sacrificio.</p>
+        <img src="imagenes/manual/p07_2.png" alt="" width="112" height="112" loading="lazy">
+        <p><strong>Escarabajo Gigante</strong>: Entrada a Catacumbas (mapa 6). Jefe de nivel bajo.</p>
+        <p>Premio: Gema Verde (se vende) o Anillo del Sacrificio.</p>
+        <img src="imagenes/manual/p07_3.png" alt="" width="112" height="112" loading="lazy">
+        <p><strong>Licántropo</strong>: Bosque este de Dardania (mapa 2). Jefe de nivel bajo.</p>
+        <p>Premio: Casco de Lobo (RM +3).</p>
+        <img src="imagenes/manual/p07_4.png" alt="" width="112" height="112" loading="lazy">
+        <p><strong>Capitán Pirata</strong>: Bosque sur de Dardania (mapa 4). Jefe de nivel medio.</p>
+        <p>Premio: Sombrero Pirata, Barca o Anillo del Sacrificio.</p>
+        <img src="imagenes/manual/p08_1.png" alt="" width="112" height="112" loading="lazy">
+        <p><strong>Árbol Capturador de Almas</strong>: Desierto de Dardania (mapa 42). Jefe de nivel medio.</p>
+        <p>Premio: 5.000 de leña o Anillo del Sacrificio.</p>
+        <img src="imagenes/manual/p08_2.png" alt="" width="112" height="112" loading="lazy">
+        <p><strong>Rey Dragón</strong>: Dungeon Helada, último piso. Jefe de nivel alto.</p>
+        <p>Premio: 10.000 de oro y 2 Gemas Sagradas o Anillo del Sacrificio. Reaparece una hora después; hace falta la Espada Mata Dragones.</p>
+        <img src="imagenes/manual/p08_3.png" alt="" width="112" height="112" loading="lazy">
+        <p><strong>Fango del Abismo</strong>: Abismo, primer piso. Jefe de nivel alto.</p>
+        <p>Premio: Pociones Negras o Anillo del Sacrificio.</p>
+        <img src="imagenes/manual/p08_4.png" alt="" width="112" height="112" loading="lazy">
+        <p><strong>General del Abismo</strong>: Abismo, segundo piso. Jefe de nivel alto.</p>
+        <p>Premio: cumplir la misión del nivel 50 (o Anillo del Sacrificio).</p>
+        <img src="imagenes/manual/p08_5.png" alt="" width="112" height="112" loading="lazy">
+        <p><strong>Folen</strong>: Abismo, su sala. Jefe de nivel el más alto.</p>
+        <p>Premio: Gema Celeste, Gema Sagrada o Anillo del Sacrificio.</p>
+      </section>
+
+      <section class="capitulo" id="gemas-para-incrustar">
+        <h3>Gemas para incrustar</h3>
+        <p>Las gemas se incrustan en armas, escudos, cascos y armaduras para mejorarlos de +1 a +9. Cada nivel suma un 1 % de daño (armas) o de defensa (lo demás).</p>
+        <img src="imagenes/manual/p09_1.png" alt="" width="64" height="64" loading="lazy">
+        <p>Rosa: de +1 a +3. La venden los herreros (50.000).</p>
+        <img src="imagenes/manual/p09_2.png" alt="" width="64" height="64" loading="lazy">
+        <p>Naranja: de +4 a +6. Criaturas fuertes y misiones.</p>
+        <img src="imagenes/manual/p09_3.png" alt="" width="64" height="64" loading="lazy">
+        <p>Violeta: de +7 a +9. Criaturas muy poderosas y misiones.</p>
+        <p><strong>Cómo</strong>: equipate el martillo de herrero, usalo al lado de un yunque y elegí la pestaña Gemas. La gema se gasta siempre: si sale, el objeto sube un nivel; si no, queda igual.</p>
+        <p class="fila">+1: 90 %  ·  +4: 60 %  ·  +7: 30 %</p>
+        <p class="fila">+2: 80 %  ·  +5: 50 %  ·  +8: 20 %</p>
+        <p class="fila">+3: 70 %  ·  +6: 40 %  ·  +9: 10 %</p>
+        <p>Cada nivel cambia el color: rosa, naranja, violeta y, en +9, épico con los tres colores.</p>
+      </section>
+
+      <section class="capitulo" id="trabajadores-y-artesanos">
+        <h3>Trabajadores y artesanos</h3>
+        <h4>El trabajador</h4>
+        <p>Solo puede ser <strong>enano</strong> y no hace la historia: empieza en nivel 1 en el bosque de los novatos.</p>
+        <p>Pescando, talando o minando junta <strong>el triple</strong> que las otras clases.</p>
+        <p>Los minerales, la leña y los lingotes se venden a <strong>1 de oro</strong>: la ganancia está en fabricar.</p>
+        <h4>Obras de artesano</h4>
+        <p>Las armas, armaduras, escudos y cascos que fabricás en la herrería o la carpintería pueden salir:</p>
+        <p class="fila"><strong>Buena</strong>  ·  +5 % de golpe, defensa y valor</p>
+        <p class="fila"><strong>Excelente</strong>  ·  +10 % de golpe, defensa y valor</p>
+        <p class="fila"><strong>Obra maestra</strong>  ·  +20 % de golpe, defensa y valor</p>
+        <p>Con más skill, más chance. Desde Buena llevan tu firma (&quot;Hecha por ...&quot;) y cada Obra maestra se anuncia a todo el reino.</p>
+        <p><strong>Maestría</strong>: cada Excelente u Obra maestra que te sale te suma chance de Obra maestra, hasta un 30 %.</p>
+        <p>Los comerciantes compran lo que les vendés, pero no lo revenden: lo que fabricás, te lo tienen que comprar a vos.</p>
+      </section>
+
+      <section class="capitulo" id="monturas">
+        <h3>Monturas</h3>
+        <p>Andan más rápido que a pie. Las vende el Mercader de Dardania, Helsinor y Cádiz, y cada una pide puntos de la skill <strong>Equitación</strong>:</p>
+        <img src="imagenes/manual/p11_1.png" alt="" width="168" height="116" loading="lazy">
+        <p class="fila"><strong>Burro</strong></p>
+        <p class="fila">25 de skill · 125 % de velocidad</p>
+        <p class="fila">15.000 de oro</p>
+        <img src="imagenes/manual/p11_2.png" alt="" width="142" height="116" loading="lazy">
+        <p class="fila"><strong>Caballo</strong></p>
+        <p class="fila">60 de skill · 150 % de velocidad</p>
+        <p class="fila">80.000 de oro</p>
+        <img src="imagenes/manual/p11_3.png" alt="" width="110" height="116" loading="lazy">
+        <p class="fila"><strong>Ciervo</strong></p>
+        <p class="fila">100 de skill · 175 % de velocidad</p>
+        <p class="fila">300.000 de oro</p>
+        <p>La <strong>Equitación</strong> no sube con puntos libres. <strong>Manual I</strong> (50.000): 25. En burro llegás a 40. <strong>Manual II</strong> (150.000): 60. En caballo llegás a 75. <strong>Manual III</strong> (500.000): 100. Los vende el Mercader de Helsinor.</p>
+        <p>Doble clic para subir o bajar. No se monta muerto, oculto ni navegando.</p>
+      </section>
+
+      <section class="capitulo" id="mapa-del-mundo-y-lugares">
+        <h3>Mapa del mundo y lugares</h3>
+        <h4>Mapa del mundo</h4>
+        <p>Con el botón Mapa de la pantalla ves todo Loudren: un punto rojo muestra dónde estás y, con el mouse encima, el nombre y la zona de cada lugar. También ves los barcos navegando.</p>
+        <img src="imagenes/manual/p12_1.png" alt="" width="248" height="158" loading="lazy">
+        <h4>Lugares para conocer</h4>
+        <p><strong>Dungeon Helada</strong>: su entrada, custodiada por dragones de hielo, está en la Tundra Helada.</p>
+        <p><strong>Canal de Cádiz</strong>: Cádiz se une por tierra con el desierto y los barcos pasan por el canal.</p>
+        <p><strong>Templo Olvidado</strong>: navegá hacia el este desde el Océano de Helsinor, más allá del Mar de las Brumas. Bajando por el altar está el Corazón del Templo.</p>
+      </section>
+
+      <section class="capitulo" id="viajes-portales-y-barcos">
+        <h3>Viajes: portales y barcos</h3>
+        <h4>Portales de viaje</h4>
+        <p>Dardania, Helsinor y Cádiz tienen un portal. Comprale un pergamino de viaje al Teletransportador (10.000 de oro) y caminá sobre el portal: te lleva a la ciudad del pergamino.</p>
+        <p>Portal: Dardania 1, 57, 40 · Helsinor 52, 79, 42 · Cádiz 86, 53, 73.</p>
+        <h4>Barcos de pasajeros</h4>
+        <p>Dos barcos dan la vuelta Dardania, Cádiz y Helsinor, y paran 15 segundos en cada puerto. Comprale un pasaje al pirata del muelle (10.000 de oro, desde nivel 15) y usalo cerca de él para subir. Para bajarte, hacé clic en el pirata cuando el barco está en su puerto. Con /BARCO ves cuánto falta; en el mapa del mundo los ves navegar.</p>
+        <img src="imagenes/manual/p13_1.png" alt="" width="236" height="116" loading="lazy">
+      </section>
+
+      <section class="capitulo" id="retos">
+        <h3>Retos</h3>
+        <p>Con <strong>/RETOS</strong> retás a otro jugador, 1 contra 1 o 2 contra 2, por oro o por objetos del inventario. Completá los datos y enviá el reto:</p>
+        <img src="imagenes/manual/p14_1.png" alt="" width="152" height="212" loading="lazy">
+        <p><strong>El nivel pesa</strong>: entre jugadores, cada nivel de diferencia (más allá de 5) te da más acierto y más daño. Un nivel 30 casi no tiene chances contra un 50.</p>
+      </section>
+
+      <section class="capitulo" id="fundar-clan">
+        <h3>Fundar clan</h3>
+        <p>Para fundar un clan necesitás <strong>100 puntos de liderazgo</strong>. Se consiguen entregándole <strong>Gemas Sagradas</strong> al Primer Fundador: cada una te da 10 puntos.</p>
+        <img src="imagenes/manual/p15_1.png" alt="" width="120" height="132" loading="lazy">
+        <p>Primer Fundador: Helsinor, casa de canjeos (52, 70, 65).</p>
+        <p>Las Gemas Sagradas las suelta el <strong>Rey Dragón</strong>, en el último piso de la Dungeon Helada (y a veces Folen). Reaparece una hora después de muerto. No es nada fácil: andá en grupo y con la <strong>Espada Mata Dragones</strong>, la única que le hace daño. Se fabrica en la herrería o se gana.</p>
+        <p>Con los puntos, usá <strong>/FUNDARCLAN</strong>.</p>
+      </section>
+
+      <section class="capitulo" id="items-de-canjeo">
+        <h3>Ítems de canjeo</h3>
+        <p>Son los objetos más fuertes de Loudren. Se cambian por <strong>puntos de canjeo</strong> con el Canjeador:</p>
+        <img src="imagenes/manual/p16_1.png" alt="" width="120" height="132" loading="lazy">
+        <p>Canjeador: Helsinor, casa de canjeos (52, 64, 65).</p>
+        <p>Los puntos de canjeo se ganan:</p>
+        <p class="item">· con las misiones del Instructor de puntos de canjeo (Dardania 1, 45, 28);</p>
+        <p class="item">· ganando eventos y torneos.</p>
+      </section>
+
+      <section class="capitulo" id="subastas">
+        <h3>Subastas</h3>
+        <p>Para subastar o comprar, hablá con el Subastador:</p>
+        <img src="imagenes/manual/p17_1.png" alt="" width="120" height="132" loading="lazy">
+        <p>Subastador: Dardania (1, 28, 21).</p>
+        <p><strong>/SUBASTAR</strong>: elegís el objeto de tu inventario y le ponés precio. Hay 10 lugares.</p>
+        <p><strong>/SUBASTAS</strong>: ves lo que está a la venta, con el detalle de cada objeto, y lo comprás. También podés retirar lo tuyo.</p>
+        <p>No tienen tiempo límite: terminan cuando alguien compra. El oro va directo a tu bóveda; lo sacás con <strong>/RETIRAR</strong> cantidad.</p>
+        <p>No se subastan objetos de novato ni los de la tienda.</p>
+      </section>
+
+      <section class="capitulo" id="comandos-utiles">
+        <h3>Comandos útiles</h3>
+        <p class="fila"><strong>/HOGAR</strong>  ·  volver a tu ciudad</p>
+        <p class="fila"><strong>/BARCO</strong>  ·  cuánto falta para el barco</p>
+        <p class="fila"><strong>/RETOS</strong>  ·  retar a otro jugador</p>
+        <p class="fila"><strong>/SUBASTAR</strong>  ·  subastar un objeto</p>
+        <p class="fila"><strong>/SUBASTAS</strong>  ·  ver las subastas</p>
+        <p class="fila"><strong>/DEPOSITAR n</strong>  ·  guardar oro en el banco</p>
+        <p class="fila"><strong>/RETIRAR n</strong>  ·  sacar oro del banco</p>
+        <p class="fila"><strong>/COMERCIAR</strong>  ·  comerciar con un jugador</p>
+        <p class="fila"><strong>/MEDITAR</strong>  ·  recuperar maná</p>
+        <p class="fila"><strong>/DESCANSAR</strong>  ·  recuperar energía</p>
+        <p class="fila"><strong>/INFOQUEST</strong>  ·  tus misiones</p>
+        <p class="fila"><strong>/CREARPARTY</strong>  ·  armar un grupo</p>
+        <p class="fila"><strong>/FUNDARCLAN</strong>  ·  fundar un clan</p>
+        <p class="fila"><strong>/CASTILLO</strong>  ·  estado de los castillos</p>
+        <p class="fila"><strong>/ENLISTAR</strong>  ·  unirte a una facción</p>
+        <p class="fila"><strong>/RANKING</strong>  ·  los mejores jugadores</p>
+        <p class="fila"><strong>/ONLINE</strong>  ·  quiénes están jugando</p>
+        <p class="fila"><strong>/PARTICIPAR</strong>  ·  entrar a un evento</p>
+        <p class="fila"><strong>/GM</strong>  ·  pedir ayuda a un GM</p>
+      </section>
+    </article>
+  </div>
+</main>
+
+<footer>
+  <p>Loudren Online · <a href="index.html">Volver a la web</a> · <a href="https://discord.gg/PVGzwPx7S" target="_blank" rel="noopener">Discord</a> · <a href="https://instagram.com/loudrenonline" target="_blank" rel="noopener">Instagram</a></p>
+</footer>
+</body>
+</html>

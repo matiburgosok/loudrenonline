@@ -216,6 +216,19 @@ footer a{ color:var(--texto); }
 #visor-imagen img{ width:100%; height:auto; display:block; }
 .online.apagado .punto{ background:#f0645a; box-shadow:0 0 8px #f0645a; }
 .online.apagado b{ color:#fca5a5; }
+/* ===== Mapa del mundo ===== */
+.mapa-mundo{ display:block; border:1px solid var(--linea-fuerte); border-radius:4px; overflow:hidden; cursor:zoom-in; }
+.mapa-mundo:hover{ border-color:var(--cian); }
+.mapa-mundo img{ display:block; width:100%; height:auto; }
+/* ===== Manual ===== */
+.manual-caja{ display:flex; align-items:center; gap:1.2rem; margin-top:2.5rem; padding:1.3rem 1.5rem; background:var(--panel); border:1px solid var(--linea-fuerte); border-left:3px solid var(--cian); border-radius:4px; text-decoration:none; color:var(--texto); }
+.manual-caja:hover{ border-color:var(--cian); }
+.manual-icono svg{ width:38px; height:38px; color:var(--cian); display:block; }
+.manual-texto{ flex:1; display:flex; flex-direction:column; }
+.manual-texto strong{ font-family:var(--serif); font-size:1.5rem; color:var(--blanco); font-weight:600; }
+.manual-texto small{ color:var(--gris); font-size:.98rem; }
+.manual-ir{ font-weight:800; font-size:.9rem; letter-spacing:.08em; text-transform:uppercase; color:var(--cian); white-space:nowrap; }
+@media (max-width: 640px){ .manual-caja{ flex-wrap:wrap; } .manual-ir{ width:100%; } }
 td.vacio{ text-align:center; color:var(--gris); padding:2rem 1rem; }
 #link-descarga[aria-disabled="true"]{ opacity:.6; cursor:default; }
 .noticia-imagen{ display:block; width:100%; height:auto; aspect-ratio:16/9; object-fit:cover; border-radius:3px; margin-bottom:1.2rem; border:1px solid var(--linea); }
@@ -232,7 +245,8 @@ td.vacio{ text-align:center; color:var(--gris); padding:2rem 1rem; }
       <li><a href="#noticias">Noticias</a></li>
       <li><a href="#ranking">Ranking</a></li>
       <li><a href="#guia">Guía</a></li>
-      <li><a href="#galeria">Galería</a></li>
+      <li><a href="#mapa">Mapa</a></li>
+        <li><a href="#galeria">Galería</a></li>
     </ul>
     <div class="lado">
       <span class="online" id="online" title="Jugadores conectados ahora"><span class="punto" aria-hidden="true"></span><span id="online-texto">Online</span> <b id="online-n">–</b></span>
@@ -319,13 +333,14 @@ td.vacio{ text-align:center; color:var(--gris); padding:2rem 1rem; }
     <div class="envoltura">
       <div class="encabezado">
         <p class="antetitulo">Empezá a jugar</p>
-        <h2 class="seccion">En tres pasos estás adentro</h2>
+        <h2 class="seccion">En 4 pasos estás adentro</h2>
       </div>
       <div class="descarga">
         <ol class="pasos">
           <li><div><strong>Descargá el cliente</strong><p>Bajá el instalador desde esta página. Es gratis y no tiene publicidad.</p></div></li>
           <li><div><strong>Instalalo</strong><p>Ejecutá el instalador y seguí los pasos. Si Windows muestra un aviso, elegí «Más información» y luego «Ejecutar de todas formas».</p></div></li>
-          <li><div><strong>Creá tu personaje</strong><p>Abrí el juego, registrá tu cuenta y elegí raza, clase y ciudad de origen. El juego se actualiza solo cada vez que lo abrís.</p></div></li>
+          <li><div><strong>Creá tu cuenta</strong><p>Abrí el juego y tocá «Crear cuenta». Elegí un nombre de cuenta (hasta 10 letras), una contraseña de al menos 5 caracteres, tu mail y un PIN de seguridad. Guardá bien la contraseña y el PIN.</p></div></li>
+          <li><div><strong>Creá tu personaje</strong><p>Entrá con tu cuenta y creá tu personaje: elegí nombre, raza, clase y ciudad de origen. El juego se actualiza solo cada vez que lo abrís.</p></div></li>
         </ol>
         <div class="caja-descarga">
           <h3>Cliente para Windows</h3>
@@ -415,11 +430,29 @@ td.vacio{ text-align:center; color:var(--gris); padding:2rem 1rem; }
           </details>
         </div>
       </div>
+      <a class="manual-caja" href="manual.html">
+        <span class="manual-icono" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H20v16H6.5a.5.5 0 0 0 0 1H20v3H6.5A2.5 2.5 0 0 1 4 19.5zM8 6v2h8V6z"/></svg></span>
+        <span class="manual-texto"><strong>Manual del juego</strong><small>La historia de Loudren, cómo entrenar, misiones, jefes, gemas, monturas, viajes, retos, clanes y comandos.</small></span>
+        <span class="manual-ir">Leer el manual →</span>
+      </a>
     </div>
   </section>
 
   <!-- ===== Galería ===== -->
-  <section class="bloque" id="galeria">
+  <section class="bloque" id="mapa">
+    <div class="envoltura">
+      <div class="encabezado">
+        <p class="antetitulo">Planeá tu viaje</p>
+        <h2 class="seccion">Mapa del mundo</h2>
+        <p class="nota">Tocá el mapa para verlo en tamaño completo.</p>
+      </div>
+      <a class="mapa-mundo" href="imagenes/mapa_grande.jpg" target="_blank" rel="noopener">
+        <img src="imagenes/mapa.jpg" alt="Mapa del mundo de Loudren: Dardania, Cádiz, Helsinor, la Ciudad del Caos, las tundras y los dungeons" width="1400" height="892" loading="lazy">
+      </a>
+    </div>
+  </section>
+
+  <section class="bloque alterna" id="galeria">
     <div class="envoltura">
       <div class="encabezado">
         <p class="antetitulo">Recorré el mundo</p>
