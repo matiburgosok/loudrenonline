@@ -1,0 +1,34 @@
+{
+ "actualizado": "2026-12-09T21:37:21-03:00",
+ "servidor": true,
+ "online": 0,
+ "version": "1.2.0",
+ "descarga": {
+  "url": "https://github.com/matiburgosok/loudrenonline/releases/latest/download/Instalador-Loudren-Online.exe",
+  "mb": 256
+ },
+ "ranking": [
+  {
+   "nombre": "MAGO",
+   "clase": "Clérigo",
+   "faccion": "ciudadano",
+   "ejercito": "",
+   "nivel": 41,
+   "exp": 28770812,
+   "ciudadanos": 0,
+   "criminales": 100,
+   "criaturas": 10
+  },
+  {
+   "nombre": "PALAGON",
+   "clase": "Paladín",
+   "faccion": "ciudadano",
+   "ejercito": "",
+   "nivel": 36,
+   "exp": 11297049,
+   "ciudadanos": 0,
+   "criminales": 0,
+   "criaturas": 227
+  }
+ ]
+}
