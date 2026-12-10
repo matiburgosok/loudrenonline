@@ -297,12 +297,17 @@ td.vacio{ text-align:center; color:var(--gris); padding:2rem 1rem; }
       </div>
       <div class="noticias">
         <article class="noticia noticia-destacada">
-          <img class="noticia-imagen" src="imagenes/galeria/paladin_impacto.jpg" alt="La espada del caballero espectral se clava en el suelo con un estallido de luz dorada" width="1280" height="720">
-          <time datetime="2026-12-09">9 de diciembre de 2026</time>
-          <h3>Poder del Paladín: un hechizo solo para paladines</h3>
-          <p>Un caballero espectral dorado aparece sobre tu objetivo, forma una espada de luz entre sus manos y la clava en el suelo con un estallido. El pergamino se vende en la tienda de magia de Dardania y solo un paladín puede aprenderlo. A cambio, los paladines ya no pueden usar Descarga Eléctrica.</p>
+          <img class="noticia-imagen" src="imagenes/galeria/lava.jpg" alt="Un aventurero entre ríos de lava encendida en el dungeon Zhor" width="1280" height="721">
+          <time datetime="2026-12-10">10 de diciembre de 2026</time>
+          <h3>El mundo se ve mejor: lava viva, una esmeralda que brilla y costas nuevas</h3>
+          <p>La lava del dungeon Zhor ahora brilla en la oscuridad: está encendida, larga destellos y su orilla anaranjada late y se mueve como las olas del mar. La esmeralda de la entrada a Gildor resplandece y suelta chispas verdes. Las costas de piedra oscura tienen sus propias olas, que rompen contra el filo de las rocas, y la arena de las playas sigue pareja al lado de los muelles. Además, al terminar la carga del juego ya no aparece una pantalla negra.</p>
         </article>
         <div class="otras">
+          <article class="noticia">
+            <time datetime="2026-12-09">9 de diciembre de 2026</time>
+            <h3>Poder del Paladín: un hechizo solo para paladines</h3>
+            <p>Un caballero espectral dorado aparece sobre tu objetivo, forma una espada de luz entre sus manos y la clava en el suelo con un estallido. El pergamino se vende en la tienda de magia de Dardania y solo un paladín puede aprenderlo. A cambio, los paladines ya no pueden usar Descarga Eléctrica.</p>
+          </article>
           <article class="noticia">
             <time datetime="2026-12-09">9 de diciembre de 2026</time>
             <h3>La nueva catedral de Dardania</h3>
@@ -317,11 +322,6 @@ td.vacio{ text-align:center; color:var(--gris); padding:2rem 1rem; }
             <time datetime="2026-12-07">7 de diciembre de 2026</time>
             <h3>Nuevas entradas a Gildor y Zhor</h3>
             <p>Los dungeons tienen entradas nuevas, los teleports se distinguen por colores y los NPCs con misiones muestran un signo de exclamación. También hay una ventana de misiones nueva.</p>
-          </article>
-          <article class="noticia">
-            <time datetime="2026-12-03">3 de diciembre de 2026</time>
-            <h3>Misiones para entrar a las facciones</h3>
-            <p>Para unirte a la Armada Real o a la Legión Oscura ahora tenés que demostrar lo que valés con una serie de misiones.</p>
           </article>
         </div>
       </div>
@@ -555,6 +555,9 @@ const escenas = [
   { img:'helsinor', texto:'Los bosques nevados de Helsinor' },
   { img:'cadiz',    texto:'El puerto de Cádiz' },
   { img:'zhor',     texto:'La entrada al dungeon Zhor' },
+  { img:'lava',     texto:'La lava del dungeon Zhor' },
+  { img:'gildor',   texto:'La esmeralda de la entrada a Gildor' },
+  { img:'muelle',   texto:'Un muelle en la Entrada a Catacumbas' },
   { img:'paladin',  texto:'Poder del Paladín: el caballero espectral' }
 ];
 const foto = (n, chica) => `imagenes/galeria/${n}${chica ? '_chica' : ''}.jpg`;
