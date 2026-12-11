@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-11T17:54:23-03:00",
+ "actualizado": "2026-12-11T18:09:23-03:00",
  "servidor": true,
- "online": 2,
+ "online": 0,
  "version": "1.2.0",
  "descarga": {
   "url": "https://github.com/matiburgosok/loudrenonline/releases/latest/download/Instalador-Loudren-Online.exe",
@@ -20,6 +20,17 @@
    "criaturas": 2
   },
   {
+   "nombre": "PALAGON",
+   "clase": "Paladín",
+   "faccion": "criminal",
+   "ejercito": "Legión Oscura",
+   "nivel": 50,
+   "exp": 0,
+   "ciudadanos": 1,
+   "criminales": 0,
+   "criaturas": 242
+  },
+  {
    "nombre": "MAGO",
    "clase": "Clérigo",
    "faccion": "ciudadano",
@@ -29,17 +40,6 @@
    "ciudadanos": 0,
    "criminales": 100,
    "criaturas": 10
-  },
-  {
-   "nombre": "PALAGON",
-   "clase": "Paladín",
-   "faccion": "ciudadano",
-   "ejercito": "",
-   "nivel": 36,
-   "exp": 11297049,
-   "ciudadanos": 0,
-   "criminales": 0,
-   "criaturas": 227
   }
  ]
 }
