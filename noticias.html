@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Todas las noticias · Loudren Online</title>
+<meta name="description" content="Todas las noticias de Loudren Online, de la más nueva a la más vieja: cada novedad y cada cambio del juego.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<!-- Generado por herramientas/manual_web.py a partir del manual del juego: no editar a mano -->
+<style>
+:root{
+  color-scheme: dark;
+  --fondo:#0f0b09; --fondo-2:#16110e; --panel:#1e1713;
+  --blanco:#f6efe4; --texto:#e9dfd1; --gris:#bcac97; --cian:#e2b04a;
+  --linea:rgba(233,223,209,.14); --linea-fuerte:rgba(233,223,209,.32);
+  --serif:"Cormorant Garamond", Garamond, Georgia, serif;
+  --sans:"Manrope", "Segoe UI", system-ui, sans-serif;
+}
+*,*::before,*::after{ box-sizing:border-box; }
+html{ scroll-behavior:smooth; scroll-padding-top:90px; }
+@media (prefers-reduced-motion: reduce){ html{ scroll-behavior:auto; } }
+body{ margin:0; background:var(--fondo); color:var(--texto); font-family:var(--sans); font-size:1.05rem; line-height:1.7; }
+a{ color:var(--cian); }
+:focus-visible{ outline:2px solid var(--cian); outline-offset:3px; border-radius:3px; }
+.barra{ position:sticky; top:0; z-index:5; background:rgba(15,11,9,.94); backdrop-filter:blur(10px); border-bottom:1px solid var(--linea); }
+.barra div{ width:min(1180px, 100% - 2.5rem); margin-inline:auto; height:68px; display:flex; align-items:center; justify-content:space-between; gap:1rem; }
+.marca{ font-family:var(--serif); font-weight:600; font-size:1.4rem; letter-spacing:.22em; color:var(--blanco); text-decoration:none; }
+.volver{ color:var(--texto); text-decoration:none; font-weight:700; font-size:.92rem; letter-spacing:.06em; border:1px solid var(--linea-fuerte); padding:.4rem .9rem; }
+.volver:hover{ color:var(--blanco); border-color:var(--cian); }
+.cabecera{ text-align:center; padding:4rem 1.25rem 2.5rem; }
+.antetitulo{ margin:0 0 .4rem; color:var(--cian); font-weight:800; font-size:.85rem; letter-spacing:.24em; text-transform:uppercase; }
+h1{ margin:0; font-family:var(--serif); font-weight:600; color:var(--blanco); font-size:clamp(2.6rem, 6vw, 4rem); letter-spacing:.06em; line-height:1.1; }
+.cabecera p.nota{ color:var(--gris); margin:.8rem auto 0; max-width:40rem; }
+.archivo{ width:min(820px, 100% - 2.5rem); margin:0 auto 5rem; display:grid; gap:1.5rem; }
+.nota-archivo{ background:var(--panel); border:1px solid var(--linea); border-radius:4px; padding:1.9rem 2.1rem; }
+.nota-archivo time{ color:var(--cian); font-weight:700; font-size:.92rem; }
+.nota-archivo h3{ font-family:var(--serif); font-weight:700; color:var(--blanco); margin:.3rem 0 .7rem; font-size:1.9rem; line-height:1.2; }
+.nota-archivo h4{ font-family:var(--serif); font-weight:700; color:var(--blanco); font-size:1.35rem; margin:1.4rem 0 .4rem; }
+.nota-archivo p{ margin:0; }
+.nota-archivo p + p{ margin-top:.6rem; }
+.nota-archivo ul{ margin:.5rem 0 .6rem; padding-left:1.2rem; }
+.nota-archivo li{ margin:.35rem 0; }
+.nota-archivo strong{ color:var(--blanco); }
+.nota-archivo .noticia-imagen{ display:block; width:100%; height:auto; border-radius:3px; margin-bottom:1.2rem; border:1px solid var(--linea); }
+footer{ border-top:1px solid var(--linea); padding:2rem 1.25rem; text-align:center; color:var(--gris); font-size:.92rem; }
+@media (max-width: 600px){ .nota-archivo{ padding:1.4rem 1.3rem; } .nota-archivo h3{ font-size:1.6rem; } }
+</style>
+</head>
+<body>
+<!-- Archivo de noticias: TODAS, de la mas nueva a la mas vieja. Al publicar una noticia nueva en index.html,
+     agregarla tambien aca arriba de todo (la portada muestra solo las recientes). -->
+<header class="barra">
+  <div>
+    <a class="marca" href="index.html">LOUDREN</a>
+    <a class="volver" href="index.html#noticias">← Volver a la web</a>
+  </div>
+</header>
+
+<main>
+  <div class="cabecera">
+    <p class="antetitulo">Novedades del reino</p>
+    <h1>Todas las noticias</h1>
+    <p class="nota">Todo lo que fue cambiando en Loudren Online, de lo más nuevo a lo más viejo. Si recién llegás, acá te ponés al día.</p>
+  </div>
+
+  <div class="archivo">
+    <article class="nota-archivo" id="n1">
+      <img class="noticia-imagen" src="imagenes/galeria/recompensa.jpg" alt="La ventana de la recompensa diaria con el premio del día 4: pociones rojas y azules" width="1280" height="721">
+      <time datetime="2026-12-10">10 de diciembre de 2026</time>
+      <h3>Loudren Online 1.0: recompensa diaria, árboles que se renuevan y más</h3>
+      <p>Loudren Online pasa a la versión 1.0. Estas son todas las novedades:</p>
+      <h4>Recompensa diaria</h4>
+      <p>Conectarte todos los días tiene premio:</p>
+      <ul>
+      <li><strong>Días 1, 2 y 3:</strong> 10.000, 20.000 y 30.000 monedas de oro.</li>
+      <li><strong>Día 4:</strong> pociones según tu clase. Si usás magia, 2.000 rojas y 2.400 azules. Si sos trabajador o de una clase sin maná, 4.000 rojas, 500 verdes y 500 amarillas. No vencen: las podés guardar en el banco, pero no se tiran ni se comercian.</li>
+      <li><strong>Días 5 y 6:</strong> pergaminos que duplican la experiencia (día 5) o el oro (día 6) durante 20 minutos. Se usan ese mismo día: a la medianoche desaparecen.</li>
+      <li><strong>Día 7:</strong> un objeto sorpresa para tu clase (arma, armadura, escudo o casco). Es solo tuyo y dura 3 días.</li>
+      </ul>
+      <p>Si faltás un día, la racha vuelve a empezar desde el día 1.</p>
+      <h4>Los árboles se renuevan</h4>
+      <p>Cada árbol da 2.000 de leña. Cuando se queda sin madera, se seca y desaparece, y en ese momento crece uno nuevo en otro lugar del mismo bosque, listo para talar.</p>
+      <h4>Velocidad de ataque por clase</h4>
+      <p>Las clases que usan maná y no son magos (como el paladín o el clérigo) atacan, tiran flechas y lanzan hechizos un poco más lento. El mago, el trabajador y las clases sin maná mantienen su velocidad.</p>
+      <h4>Arreglos</h4>
+      <ul>
+      <li>El daño del apuñalamiento del asesino ahora se ve en pantalla para todos.</li>
+      <li>La tecla F10 ya no traba el juego.</li>
+      <li>El inventario y los hechizos se ven bien en monitores grandes.</li>
+      <li>Al entrar con tu personaje se ve solo la pantalla de carga, sin la ventana de la cuenta atrás.</li>
+      <li>Las letras de la consola tienen colores más suaves a la vista.</li>
+      <li>Las puntas de los puentes se funden mejor con el pasto.</li>
+      </ul>
+    </article>
+    <article class="nota-archivo" id="n2">
+      <img class="noticia-imagen" src="imagenes/galeria/lava.jpg" alt="Un aventurero entre ríos de lava encendida en el dungeon Zhor" width="1280" height="721">
+      <time datetime="2026-12-10">10 de diciembre de 2026</time>
+      <h3>El mundo se ve mejor: lava viva, una esmeralda que brilla y costas nuevas</h3>
+      <p>La lava del dungeon Zhor ahora brilla en la oscuridad: está encendida, larga destellos y su orilla anaranjada late y se mueve como las olas del mar. La esmeralda de la entrada a Gildor resplandece y suelta chispas verdes. Las costas de piedra oscura tienen sus propias olas, que rompen contra el filo de las rocas, y la arena de las playas sigue pareja al lado de los muelles. Además, al terminar la carga del juego ya no aparece una pantalla negra.</p>
+    </article>
+    <article class="nota-archivo" id="n3">
+      <time datetime="2026-12-09">9 de diciembre de 2026</time>
+      <h3>Poder del Paladín: un hechizo solo para paladines</h3>
+      <p>Un caballero espectral dorado aparece sobre tu objetivo, forma una espada de luz entre sus manos y la clava en el suelo con un estallido. El pergamino se vende en la tienda de magia de Dardania y solo un paladín puede aprenderlo. A cambio, los paladines ya no pueden usar Descarga Eléctrica.</p>
+    </article>
+    <article class="nota-archivo" id="n4">
+      <time datetime="2026-12-09">9 de diciembre de 2026</time>
+      <h3>La nueva catedral de Dardania</h3>
+      <p>Dardania estrena una catedral gótica con interior propio: bancos, altar y el sacerdote esperándote adentro. Afuera, un pequeño cementerio con lápidas.</p>
+    </article>
+    <article class="nota-archivo" id="n5">
+      <time datetime="2026-12-09">9 de diciembre de 2026</time>
+      <h3>El mapa del mundo te guía</h3>
+      <p>El mapa ahora marca adónde ir en tus misiones y adónde volver a cobrarlas. Pasá el mouse por cualquier zona y vas a ver qué criaturas viven ahí, incluso adentro de los dungeons.</p>
+    </article>
+    <article class="nota-archivo" id="n6">
+      <time datetime="2026-12-07">7 de diciembre de 2026</time>
+      <h3>Nuevas entradas a Gildor y Zhor</h3>
+      <p>Los dungeons tienen entradas nuevas, los teleports se distinguen por colores y los NPCs con misiones muestran un signo de exclamación. También hay una ventana de misiones nueva.</p>
+    </article>
+    <article class="nota-archivo" id="n7">
+      <time datetime="2026-12-03">3 de diciembre de 2026</time>
+      <h3>Misiones para entrar a las facciones</h3>
+      <p>Para unirte a la Armada Real o a la Legión Oscura ahora tenés que demostrar lo que valés con una serie de misiones.</p>
+    </article>
+  </div>
+</main>
+
+<footer>
+  <p>Loudren Online · <a href="index.html">Volver a la web</a> · <a href="manual.html">Manual del juego</a> · <a href="https://discord.gg/PVGzwPx7S" target="_blank" rel="noopener">Discord</a> · <a href="https://instagram.com/loudrenonline" target="_blank" rel="noopener">Instagram</a></p>
+</footer>
+</body>
+</html>
