@@ -132,6 +132,10 @@ h2.seccion{ font-family:var(--serif); font-weight:600; color:var(--blanco); font
 .noticia p{ margin:0; }
 .otras{ display:grid; gap:1.5rem; }
 .principal{ display:grid; gap:1.5rem; align-content:start; }
+.noticia h4{ font-family:var(--serif); font-weight:700; color:var(--blanco); font-size:1.3rem; margin:1.4rem 0 .4rem; }
+.noticia ul{ margin:.5rem 0 .6rem; padding-left:1.2rem; }
+.noticia li{ margin:.35rem 0; }
+.noticia p + p{ margin-top:.6rem; }
 @media (max-width: 820px){ .noticias{ grid-template-columns:1fr; } }
 
 .descarga{ display:grid; grid-template-columns:1fr 1fr; gap:3rem; align-items:center; }
@@ -301,26 +305,38 @@ td.vacio{ text-align:center; color:var(--gris); padding:2rem 1rem; }
         <article class="noticia noticia-destacada">
           <img class="noticia-imagen" src="imagenes/galeria/recompensa.jpg" alt="La ventana de la recompensa diaria con el premio del día 4: pociones rojas y azules" width="1280" height="721">
           <time datetime="2026-12-10">10 de diciembre de 2026</time>
-          <h3>Loudren Online 1.0: llega la recompensa diaria</h3>
-          <p>Ahora conectarte todos los días tiene premio. Los primeros tres días recibís oro (10.000, 20.000 y 30.000). El cuarto día te llevás pociones según tu clase: 2.000 rojas y 2.400 azules si usás magia, o 4.000 rojas, 500 verdes y 500 amarillas si sos trabajador o de una clase sin maná. Esas pociones no vencen: las podés guardar en el banco, pero no se tiran ni se comercian. Los días 5 y 6 recibís pergaminos que duplican la experiencia o el oro durante 20 minutos, y el día 7 un objeto sorpresa para tu clase. Si faltás un día, la racha vuelve a empezar desde el día 1.</p>
+          <h3>Loudren Online 1.0: recompensa diaria, árboles que se renuevan y más</h3>
+          <p>Loudren Online pasa a la versión 1.0. Estas son todas las novedades:</p>
+          <h4>Recompensa diaria</h4>
+          <p>Conectarte todos los días tiene premio:</p>
+          <ul>
+            <li><strong>Días 1, 2 y 3:</strong> 10.000, 20.000 y 30.000 monedas de oro.</li>
+            <li><strong>Día 4:</strong> pociones según tu clase. Si usás magia, 2.000 rojas y 2.400 azules. Si sos trabajador o de una clase sin maná, 4.000 rojas, 500 verdes y 500 amarillas. No vencen: las podés guardar en el banco, pero no se tiran ni se comercian.</li>
+            <li><strong>Días 5 y 6:</strong> pergaminos que duplican la experiencia (día 5) o el oro (día 6) durante 20 minutos. Se usan ese mismo día: a la medianoche desaparecen.</li>
+            <li><strong>Día 7:</strong> un objeto sorpresa para tu clase (arma, armadura, escudo o casco). Es solo tuyo y dura 3 días.</li>
+          </ul>
+          <p>Si faltás un día, la racha vuelve a empezar desde el día 1.</p>
+          <h4>Los árboles se renuevan</h4>
+          <p>Cada árbol da 2.000 de leña. Cuando se queda sin madera, se seca y desaparece, y en ese momento crece uno nuevo en otro lugar del mismo bosque, listo para talar.</p>
+          <h4>Velocidad de ataque por clase</h4>
+          <p>Las clases que usan maná y no son magos (como el paladín o el clérigo) atacan, tiran flechas y lanzan hechizos un poco más lento. El mago, el trabajador y las clases sin maná mantienen su velocidad.</p>
+          <h4>Arreglos</h4>
+          <ul>
+            <li>El daño del apuñalamiento del asesino ahora se ve en pantalla para todos.</li>
+            <li>La tecla F10 ya no traba el juego.</li>
+            <li>El inventario y los hechizos se ven bien en monitores grandes.</li>
+            <li>Al entrar con tu personaje se ve solo la pantalla de carga, sin la ventana de la cuenta atrás.</li>
+            <li>Las letras de la consola tienen colores más suaves a la vista.</li>
+            <li>Las puntas de los puentes se funden mejor con el pasto.</li>
+          </ul>
         </article>
+        </div>
+        <div class="otras">
           <article class="noticia">
             <img class="noticia-imagen" src="imagenes/galeria/lava.jpg" alt="Un aventurero entre ríos de lava encendida en el dungeon Zhor" width="1280" height="721">
             <time datetime="2026-12-10">10 de diciembre de 2026</time>
             <h3>El mundo se ve mejor: lava viva, una esmeralda que brilla y costas nuevas</h3>
             <p>La lava del dungeon Zhor ahora brilla en la oscuridad: está encendida, larga destellos y su orilla anaranjada late y se mueve como las olas del mar. La esmeralda de la entrada a Gildor resplandece y suelta chispas verdes. Las costas de piedra oscura tienen sus propias olas, que rompen contra el filo de las rocas, y la arena de las playas sigue pareja al lado de los muelles. Además, al terminar la carga del juego ya no aparece una pantalla negra.</p>
-          </article>
-        </div>
-        <div class="otras">
-          <article class="noticia">
-            <time datetime="2026-12-10">10 de diciembre de 2026</time>
-            <h3>Los árboles se renuevan</h3>
-            <p>Cada árbol da 2.000 de leña. Cuando se queda sin madera, se seca y desaparece, y en ese momento crece uno nuevo en otro lugar del mismo bosque, listo para talar. Así los leñadores tienen que recorrer el bosque en vez de quedarse siempre en el mismo árbol.</p>
-          </article>
-          <article class="noticia">
-            <time datetime="2026-12-10">10 de diciembre de 2026</time>
-            <h3>Ajustes y arreglos</h3>
-            <p>Las clases que usan maná y no son magos (como el paladín o el clérigo) atacan y lanzan hechizos un poco más lento; el mago, el trabajador y las clases sin maná mantienen su velocidad. El daño del apuñalamiento del asesino ahora se ve en pantalla para todos. Arreglamos la tecla F10, que podía trabar el juego, y el inventario y los hechizos ya se ven bien en monitores grandes. Además, la pantalla de carga aparece limpia, las letras de la consola son más suaves a la vista y las puntas de los puentes se funden mejor con el pasto.</p>
           </article>
           <article class="noticia">
             <time datetime="2026-12-09">9 de diciembre de 2026</time>
