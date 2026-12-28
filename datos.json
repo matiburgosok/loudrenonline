@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T11:09:23-03:00",
+ "actualizado": "2026-12-28T11:24:23-03:00",
  "servidor": true,
  "online": 0,
  "version": "1.2.0",
@@ -41,5 +41,7 @@
    "criminales": 100,
    "criaturas": 10
   }
- ]
+ ],
+ "clanes": [],
+ "clan_semana_pasada": null
 }
