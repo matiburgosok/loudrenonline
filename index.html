@@ -156,6 +156,9 @@ h2.seccion{ font-family:var(--serif); font-weight:600; color:var(--blanco); font
 
 .pestanas{ display:flex; justify-content:center; gap:.5rem; flex-wrap:wrap; margin-bottom:1.5rem; }
 .pestana{ font-family:var(--sans); font-weight:800; font-size:.9rem; letter-spacing:.08em; text-transform:uppercase; background:transparent; color:var(--gris); border:1px solid var(--linea); padding:.55rem 1.2rem; cursor:pointer; }
+.nota-clanes{ text-align:center; margin:0 auto 1.25rem; max-width:62ch; }
+.nota-clanes strong{ color:var(--texto, inherit); }
+.clan-extra{ display:block; font-size:.8rem; font-weight:400; color:var(--gris); }
 .pestana[aria-selected="true"]{ background:var(--cian); color:#1f1505; border-color:var(--cian); }
 .tabla-scroll{ overflow-x:auto; border:1px solid var(--linea); border-radius:4px; background:var(--panel); }
 table{ width:100%; border-collapse:collapse; min-width:580px; }
@@ -361,7 +364,7 @@ td.vacio{ text-align:center; color:var(--gris); padding:2rem 1rem; }
         </ol>
         <div class="caja-descarga">
           <h3>Cliente para Windows</h3>
-          <p class="peso" id="peso">Versión 1.2</p>
+          <p class="peso" id="peso">Versión 1.0</p>
           <a class="btn btn-cian" href="#" id="link-descarga" aria-disabled="true">Muy pronto</a>
           <p class="nota" id="nota-descarga">El instalador va a estar disponible muy pronto.</p>
           <div class="requisitos">
@@ -390,10 +393,12 @@ td.vacio{ text-align:center; color:var(--gris); padding:2rem 1rem; }
         <button class="pestana" role="tab" aria-selected="true" data-tabla="nivel">Por nivel</button>
         <button class="pestana" role="tab" aria-selected="false" data-tabla="ciudadanos">Ciudadanos</button>
         <button class="pestana" role="tab" aria-selected="false" data-tabla="criminales">Criminales</button>
+        <button class="pestana" role="tab" aria-selected="false" data-tabla="clanes">Clanes</button>
       </div>
+      <p class="nota nota-clanes" id="nota-clanes" hidden></p>
       <div class="tabla-scroll">
         <table>
-          <thead>
+          <thead id="cabeza-ranking">
             <tr><th>#</th><th>Personaje</th><th>Clase</th><th>Facción</th><th class="num">Nivel</th><th class="num" id="col-matados">Criaturas</th></tr>
           </thead>
           <tbody id="cuerpo-ranking"></tbody>
@@ -516,9 +521,35 @@ menu.addEventListener('click', e => { if (e.target.tagName === 'A') { menu.class
 
 /* Datos del servidor: datos.json lo arma herramientas/web.py en la PC del servidor */
 const cuerpo = document.getElementById('cuerpo-ranking');
-let personajes = [];
+let personajes = [], clanes = [], clanPasado = null;
+const cabeza = document.getElementById('cabeza-ranking'), cabezaPersonajes = cabeza.innerHTML;
+const notaClanes = document.getElementById('nota-clanes');
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function mostrarClanes(){
+  cabeza.innerHTML = '<tr><th>#</th><th>Clan</th><th>Líder</th><th class="num">Nivel</th><th class="num">Miembros</th><th class="num">Misiones</th><th class="num">Prestigio semanal</th><th class="num">Prestigio total</th></tr>';
+  notaClanes.innerHTML = 'Cada semana los clanes tienen misiones nuevas, y con cada una suman puntos de prestigio. El lunes la tabla vuelve a empezar.' +
+    (clanPasado ? ` El mejor clan de la última semana fue <strong>${esc(clanPasado.nombre)}</strong>, con ${clanPasado.puntos} puntos de prestigio.` : '');
+  if (!clanes.length) { cuerpo.innerHTML = '<tr><td colspan="8" class="vacio">Todavía no hay clanes en el ranking. ¡Fundá el primero!</td></tr>'; return; }
+  cuerpo.innerHTML = clanes.slice(0, 20).map((c,i) => {
+    const extra = [];
+    if (c.guaridas.length) extra.push('Domina la ' + c.guaridas.join(' y la '));
+    if (c.ganadas) extra.push(c.ganadas === 1 ? 'Ganó 1 semana' : `Ganó ${c.ganadas} semanas`);
+    return `
+    <tr>
+      <td class="puesto">${i+1}</td>
+      <td class="personaje">${esc(c.nombre)}${extra.length ? `<span class="clan-extra">${esc(extra.join(' · '))}</span>` : ''}</td>
+      <td>${esc(c.lider)}</td>
+      <td class="num">${c.nivel}</td>
+      <td class="num">${c.miembros}</td>
+      <td class="num">${c.cumplidas} de ${c.misiones}</td>
+      <td class="num">${c.semana}</td>
+      <td class="num">${c.puntos}</td>
+    </tr>`; }).join('');
+}
 function mostrarRanking(tipo){
+  notaClanes.hidden = tipo !== 'clanes';
+  if (tipo === 'clanes') { mostrarClanes(); return; }
+  cabeza.innerHTML = cabezaPersonajes;
   let lista = [...personajes], col = 'criaturas', titulo = 'Criaturas';
   if (tipo === 'ciudadanos') { lista = lista.filter(p => p.faccion === 'ciudadano').sort((a,b) => b.criminales - a.criminales || b.nivel - a.nivel); col = 'criminales'; titulo = 'Criminales matados'; }
   if (tipo === 'criminales') { lista = lista.filter(p => p.faccion === 'criminal').sort((a,b) => b.ciudadanos - a.ciudadanos || b.nivel - a.nivel); col = 'ciudadanos'; titulo = 'Ciudadanos matados'; }
@@ -547,10 +578,11 @@ function mostrarDatos(d){
   document.getElementById('online-n').textContent = prendido ? d.online : 'apagado';
   document.getElementById('online').classList.toggle('apagado', !prendido);
   personajes = d.ranking || [];
+  clanes = d.clanes || []; clanPasado = d.clan_semana_pasada || null;
   mostrarRanking(document.querySelector('.pestana[aria-selected="true"]').dataset.tabla);
   const f = new Date(d.actualizado);
   document.getElementById('nota-ranking').textContent = 'Se actualiza cada 15 minutos. Última vez: ' +
-    f.toLocaleDateString('es-AR', {day:'numeric', month:'long'}) + ', ' + f.toLocaleTimeString('es-AR', {hour:'2-digit', minute:'2-digit'}) + '.';
+    f.toLocaleDateString('es-AR', {day:'numeric', month:'long'}) + ', ' + f.toLocaleTimeString('es-AR', {hour:'2-digit', minute:'2-digit', hour12:false}) + '.';
   const v = (d.version || '').split('.').slice(0, 2).join('.');
   document.getElementById('peso').textContent = 'Versión ' + v + (d.descarga && d.descarga.mb ? ' · ' + d.descarga.mb + ' MB' : '');
   const link = document.getElementById('link-descarga');
