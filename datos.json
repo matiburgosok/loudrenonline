@@ -1,24 +1,13 @@
 {
- "actualizado": "2026-12-29T00:24:23-03:00",
+ "actualizado": "2026-12-29T00:41:31-03:00",
  "servidor": true,
- "online": 1,
+ "online": 0,
  "version": "1.0.0",
  "descarga": {
   "url": "https://github.com/matiburgosok/loudrenonline/releases/latest/download/Instalador-Loudren-Online.exe",
   "mb": 266
  },
  "ranking": [
-  {
-   "nombre": "EEEEE",
-   "clase": "Clérigo",
-   "faccion": "ciudadano",
-   "ejercito": "",
-   "nivel": 70,
-   "exp": 0,
-   "ciudadanos": 0,
-   "criminales": 0,
-   "criaturas": 0
-  },
   {
    "nombre": "ARATHUD",
    "clase": "Asesino",
@@ -51,6 +40,17 @@
    "ciudadanos": 0,
    "criminales": 100,
    "criaturas": 10
+  },
+  {
+   "nombre": "EEEEE",
+   "clase": "Clérigo",
+   "faccion": "ciudadano",
+   "ejercito": "",
+   "nivel": 11,
+   "exp": 100,
+   "ciudadanos": 0,
+   "criminales": 0,
+   "criaturas": 5
   }
  ],
  "clanes": [],
