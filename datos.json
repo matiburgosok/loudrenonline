@@ -1,24 +1,13 @@
 {
- "actualizado": "2026-12-30T14:54:23-03:00",
+ "actualizado": "2026-12-30T15:09:23-03:00",
  "servidor": true,
- "online": 1,
+ "online": 0,
  "version": "1.0.0",
  "descarga": {
   "url": "https://github.com/matiburgosok/loudrenonline/releases/latest/download/Instalador-Loudren-Online.exe",
   "mb": 266
  },
  "ranking": [
-  {
-   "nombre": "EWEQEQE",
-   "clase": "Clérigo",
-   "faccion": "ciudadano",
-   "ejercito": "",
-   "nivel": 70,
-   "exp": 0,
-   "ciudadanos": 0,
-   "criminales": 0,
-   "criaturas": 0
-  },
   {
    "nombre": "NAN",
    "clase": "Clérigo",
@@ -73,6 +62,17 @@
    "ciudadanos": 0,
    "criminales": 0,
    "criaturas": 5
+  },
+  {
+   "nombre": "EWEQEQE",
+   "clase": "Clérigo",
+   "faccion": "ciudadano",
+   "ejercito": "",
+   "nivel": 7,
+   "exp": 1714,
+   "ciudadanos": 0,
+   "criminales": 0,
+   "criaturas": 2
   },
   {
    "nombre": "DIEGO",
